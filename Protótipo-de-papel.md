@@ -16,10 +16,10 @@
 ![](https://github.com/pi2-fga/201901-Perfilometro-Frontend/blob/master/pictures/IMG_7993.JPG)
 
 #### **Comparação de perfil**
-![](https://github.com/pi2-fga/201901-Perfilometro-Frontend/blob/master/pictures/IMG_7994.JPG)
+![](https://github.com/pi2-fga/201901-Perfilometro-Frontend/blob/master/pictures/IMG_7994.jpg)
 
 #### **Lista de sensores** 
-![](https://github.com/pi2-fga/201901-Perfilometro-Frontend/blob/master/pictures/IMG_7995.JPG)
+![](https://github.com/pi2-fga/201901-Perfilometro-Frontend/blob/master/pictures/IMG_7995.jpg)
 
 #### **Avisos ao usuário** 
 ![](https://github.com/pi2-fga/201901-Perfilometro-Frontend/blob/master/pictures/IMG_7996.JPG)
